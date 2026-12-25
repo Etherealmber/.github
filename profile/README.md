@@ -12,14 +12,14 @@
 
 <!-- STATS:START -->
 ![repositories](https://img.shields.io/badge/repositories-5-24292f?style=flat-square&logo=github&logoColor=white)
-![commits](https://img.shields.io/badge/commits-2640-24292f?style=flat-square)
-![merged PRs](https://img.shields.io/badge/merged%20PRs-509-2ea44f?style=flat-square)
+![commits](https://img.shields.io/badge/commits-2663-24292f?style=flat-square)
+![merged PRs](https://img.shields.io/badge/merged%20PRs-513-2ea44f?style=flat-square)
 ![releases](https://img.shields.io/badge/releases-10-2ea44f?style=flat-square)
 ![closed issues](https://img.shields.io/badge/closed%20issues-109-24292f?style=flat-square)
 ![license](https://img.shields.io/badge/license-MIT-3da639?style=flat-square)
 ![based in](https://img.shields.io/badge/based%20in-Morocco-c1272d?style=flat-square)
 
-<sub>🔄 Auto-refreshed from the GitHub API — last update **2026-12-24**. No manual edits needed.</sub>
+<sub>🔄 Auto-refreshed from the GitHub API — last update **2026-12-25**. No manual edits needed.</sub>
 <!-- STATS:END -->
 
 [What we do](#-what-we-do) · [Products](#-products) · [Where it runs](#-where-it-runs) · [Repositories](#%EF%B8%8F-repositories) · [Latest releases](#-latest-releases) · [Not done yet](#-what-is-not-done-yet) · [Desktop releases](#-desktop-releases--unsigned-on-purpose-for-now) · [Discord](#-atlas-bot--discord--coming-soon) · [Morocco requirements](#%EF%B8%8F-what-morocco-still-requires) · [Roadmap](#-roadmap) · [Contact](#-contact)
@@ -162,11 +162,11 @@ The customer-facing storefront, reading products, stock, prices and media straig
 <!-- REPOS:START -->
 | Repository | What it is | Version | Delivery |
 |---|---|---|---|
-| [**atlas-commerce**](https://github.com/Etherealmber/atlas-commerce) | ERP / POS / invoicing core — Cloudflare Workers, D1, R2, React | ![0.9.7-beta](https://img.shields.io/badge/version-0.9.7--beta-8250df?style=flat-square) | ![1,270 commits](https://img.shields.io/badge/1,270%20commits-338%20PRs-2ea44f?style=flat-square) |
+| [**atlas-commerce**](https://github.com/Etherealmber/atlas-commerce) | ERP / POS / invoicing core — Cloudflare Workers, D1, R2, React | ![0.9.7-beta](https://img.shields.io/badge/version-0.9.7--beta-8250df?style=flat-square) | ![1,280 commits](https://img.shields.io/badge/1,280%20commits-340%20PRs-2ea44f?style=flat-square) |
 | [**atlas-commerce-android**](https://github.com/Etherealmber/atlas-commerce-android) | Native Android companion — Kotlin + Jetpack Compose, Android 11+ | [![1.9.1](https://img.shields.io/badge/v1.9.1-1.9.1%20latest-2ea44f?style=flat-square)](https://github.com/Etherealmber/atlas-commerce-android/releases) | ![691 commits](https://img.shields.io/badge/691%20commits-124%20PRs-2ea44f?style=flat-square) ![releases](https://img.shields.io/badge/releases-10-2ea44f?style=flat-square) |
-| [**atlas-commerce-desktop**](https://github.com/Etherealmber/atlas-commerce-desktop) | Native desktop client — Rust + egui, Windows / Linux / macOS (unsigned) | ![0.3.2](https://img.shields.io/badge/version-0.3.2-8250df?style=flat-square) | ![587 commits](https://img.shields.io/badge/587%20commits-35%20PRs-2ea44f?style=flat-square) |
+| [**atlas-commerce-desktop**](https://github.com/Etherealmber/atlas-commerce-desktop) | Native desktop client — Rust + egui, Windows / Linux / macOS (unsigned) | ![0.3.2](https://img.shields.io/badge/version-0.3.2-8250df?style=flat-square) | ![599 commits](https://img.shields.io/badge/599%20commits-37%20PRs-2ea44f?style=flat-square) |
 | [**afmarbre-main**](https://github.com/Etherealmber/afmarbre-main) | Client platform — catalogue, quotes, CMS admin on Workers | `—` | ![5 commits](https://img.shields.io/badge/5%20commits-0%20PRs-9e9e9e?style=flat-square) |
-| [**\.github**](https://github.com/Etherealmber/.github) | Organization profile and brand assets (this page) | `—` | ![87 commits](https://img.shields.io/badge/87%20commits-12%20PRs-2ea44f?style=flat-square) ![profile](https://img.shields.io/badge/profile-live-2ea44f?style=flat-square) |
+| [**\.github**](https://github.com/Etherealmber/.github) | Organization profile and brand assets (this page) | `—` | ![88 commits](https://img.shields.io/badge/88%20commits-12%20PRs-2ea44f?style=flat-square) ![profile](https://img.shields.io/badge/profile-live-2ea44f?style=flat-square) |
 <!-- REPOS:END -->
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
