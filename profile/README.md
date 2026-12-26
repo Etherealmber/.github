@@ -12,14 +12,14 @@
 
 <!-- STATS:START -->
 ![repositories](https://img.shields.io/badge/repositories-5-24292f?style=flat-square&logo=github&logoColor=white)
-![commits](https://img.shields.io/badge/commits-2663-24292f?style=flat-square)
-![merged PRs](https://img.shields.io/badge/merged%20PRs-513-2ea44f?style=flat-square)
-![releases](https://img.shields.io/badge/releases-10-2ea44f?style=flat-square)
-![closed issues](https://img.shields.io/badge/closed%20issues-109-24292f?style=flat-square)
+![commits](https://img.shields.io/badge/commits-2713-24292f?style=flat-square)
+![merged PRs](https://img.shields.io/badge/merged%20PRs-532-2ea44f?style=flat-square)
+![releases](https://img.shields.io/badge/releases-13-2ea44f?style=flat-square)
+![closed issues](https://img.shields.io/badge/closed%20issues-113-24292f?style=flat-square)
 ![license](https://img.shields.io/badge/license-MIT-3da639?style=flat-square)
 ![based in](https://img.shields.io/badge/based%20in-Morocco-c1272d?style=flat-square)
 
-<sub>🔄 Auto-refreshed from the GitHub API — last update **2026-12-25**. No manual edits needed.</sub>
+<sub>🔄 Auto-refreshed from the GitHub API — last update **2026-12-26**. No manual edits needed.</sub>
 <!-- STATS:END -->
 
 [What we do](#-what-we-do) · [Products](#-products) · [Where it runs](#-where-it-runs) · [Repositories](#%EF%B8%8F-repositories) · [Latest releases](#-latest-releases) · [Not done yet](#-what-is-not-done-yet) · [Desktop releases](#-desktop-releases--unsigned-on-purpose-for-now) · [Discord](#-atlas-bot--discord--coming-soon) · [Morocco requirements](#%EF%B8%8F-what-morocco-still-requires) · [Roadmap](#-roadmap) · [Contact](#-contact)
@@ -58,7 +58,7 @@ No opaque SaaS subscriptions, no dedicated servers, no locked-in vendor. Every d
 
 ## 📦 Products
 
-### 🧾 Atlas Commerce — web core · <!--VER:atlas-commerce-->`0.9.7-beta`<!--/VER-->
+### 🧾 Atlas Commerce — web core · <!--VER:atlas-commerce-->`0.9.9-alpha.1`<!--/VER-->
 
 The operational core, self-hosted on Cloudflare Workers. Fully themeable (light / dark, densities, text sizes), French-first, phone-aware.
 
@@ -109,7 +109,7 @@ Native Kotlin + Jetpack Compose (Material 3), `minSdk 30` — **Android 11 and u
 
 </details>
 
-### 🖥️ Atlas Commerce for Desktop · <!--VER:atlas-commerce-desktop-->`0.3.2`<!--/VER-->
+### 🖥️ Atlas Commerce for Desktop · <!--VER:atlas-commerce-desktop-->`0.1.0-alpha.1`<!--/VER-->
 
 Native Rust + egui (fastframe) client for **Windows, Linux and macOS** — no browser engine, no telemetry, `reqwest` + rustls.
 
@@ -162,11 +162,11 @@ The customer-facing storefront, reading products, stock, prices and media straig
 <!-- REPOS:START -->
 | Repository | What it is | Version | Delivery |
 |---|---|---|---|
-| [**atlas-commerce**](https://github.com/Etherealmber/atlas-commerce) | ERP / POS / invoicing core — Cloudflare Workers, D1, R2, React | ![0.9.7-beta](https://img.shields.io/badge/version-0.9.7--beta-8250df?style=flat-square) | ![1,280 commits](https://img.shields.io/badge/1,280%20commits-340%20PRs-2ea44f?style=flat-square) |
+| [**atlas-commerce**](https://github.com/Etherealmber/atlas-commerce) | ERP / POS / invoicing core — Cloudflare Workers, D1, R2, React | ![0.9.9-alpha.1](https://img.shields.io/badge/version-0.9.9--alpha.1-8250df?style=flat-square) | ![1,299 commits](https://img.shields.io/badge/1,299%20commits-349%20PRs-2ea44f?style=flat-square) ![releases](https://img.shields.io/badge/releases-3-2ea44f?style=flat-square) |
 | [**atlas-commerce-android**](https://github.com/Etherealmber/atlas-commerce-android) | Native Android companion — Kotlin + Jetpack Compose, Android 11+ | [![1.9.1](https://img.shields.io/badge/v1.9.1-1.9.1%20latest-2ea44f?style=flat-square)](https://github.com/Etherealmber/atlas-commerce-android/releases) | ![691 commits](https://img.shields.io/badge/691%20commits-124%20PRs-2ea44f?style=flat-square) ![releases](https://img.shields.io/badge/releases-10-2ea44f?style=flat-square) |
-| [**atlas-commerce-desktop**](https://github.com/Etherealmber/atlas-commerce-desktop) | Native desktop client — Rust + egui, Windows / Linux / macOS (unsigned) | ![0.3.2](https://img.shields.io/badge/version-0.3.2-8250df?style=flat-square) | ![599 commits](https://img.shields.io/badge/599%20commits-37%20PRs-2ea44f?style=flat-square) |
+| [**atlas-commerce-desktop**](https://github.com/Etherealmber/atlas-commerce-desktop) | Native desktop client — Rust + egui, Windows / Linux / macOS (unsigned) | ![0.1.0-alpha.1](https://img.shields.io/badge/version-0.1.0--alpha.1-8250df?style=flat-square) | ![629 commits](https://img.shields.io/badge/629%20commits-47%20PRs-2ea44f?style=flat-square) |
 | [**afmarbre-main**](https://github.com/Etherealmber/afmarbre-main) | Client platform — catalogue, quotes, CMS admin on Workers | `—` | ![5 commits](https://img.shields.io/badge/5%20commits-0%20PRs-9e9e9e?style=flat-square) |
-| [**\.github**](https://github.com/Etherealmber/.github) | Organization profile and brand assets (this page) | `—` | ![88 commits](https://img.shields.io/badge/88%20commits-12%20PRs-2ea44f?style=flat-square) ![profile](https://img.shields.io/badge/profile-live-2ea44f?style=flat-square) |
+| [**\.github**](https://github.com/Etherealmber/.github) | Organization profile and brand assets (this page) | `—` | ![89 commits](https://img.shields.io/badge/89%20commits-12%20PRs-2ea44f?style=flat-square) ![profile](https://img.shields.io/badge/profile-live-2ea44f?style=flat-square) |
 <!-- REPOS:END -->
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
@@ -212,7 +212,7 @@ Honest list — these are the open items, in the order they are being worked on.
 <!-- PROGRESS:START -->
 | Product | Progress | Reading |
 |---|---|---|
-| **Atlas Commerce (web core)** | ![92%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%93-92%25-2ea44f?style=flat-square) **92 %** | `0.9.7-beta` pre-1.0 blockers closed on main; `src/` and `worker/` both type-check at **0 errors** and the guards hold them there. DGI clearance still runs on the stub adapter until the official platform opens |
+| **Atlas Commerce (web core)** | ![92%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%93-92%25-2ea44f?style=flat-square) **92 %** | `0.9.9-alpha.1` pre-1.0 blockers closed on main; `src/` and `worker/` both type-check at **0 errors** and the guards hold them there. DGI clearance still runs on the stub adapter until the official platform opens |
 | **Atlas Commerce Android** | ![96%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88-96%25-2ea44f?style=flat-square) **96 %** | `1.9.1` — Android 11+ (`minSdk 30`); queue replay, retry policy and receipt guards covered by 18 contract tests in CI, printer permission guard added for Android 12+ |
 | **Atlas Commerce Desktop** | ![15%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93-15%25-6e7681?style=flat-square) **15 %** | **Pre-release underway at `0.1.0`.** Being rebuilt toward full web feature parity with a stronger offline layer than Android can offer — no mobile storage or battery limits. Previous `0.3.2` code is being superseded |
 | **Atlas Shop** | ![0%](https://img.shields.io/badge/%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93-0%25-6e7681?style=flat-square) **0 %** | Not started — the next major build |
@@ -282,14 +282,14 @@ A **Discord server** for Etherealmber is on the way, with an **Atlas bot** to go
 <!-- ROADMAP:START -->
 | Quarter | Milestone | Scope | Status | Progress |
 |---|---|---|---|---|
-| **Q4 2026** | **Atlas Commerce 1.0** | Blocker sweep done on main (#215, #216): DGI mounted, dunning fixed, blank-D1 migrations green in CI, payroll gate aligned. Remaining: DGI live submission once the official platform opens _(live: `0.9.7-beta`)_ | 🟡 in progress | ![92%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%93-92%25-2ea44f?style=flat-square) |
+| **Q4 2026** | **Atlas Commerce 1.0** | Blocker sweep done on main (#215, #216): DGI mounted, dunning fixed, blank-D1 migrations green in CI, payroll gate aligned. Remaining: DGI live submission once the official platform opens _(live: `0.9.9-alpha.1`)_ | 🟡 in progress | ![92%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%93-92%25-2ea44f?style=flat-square) |
 | **Q4 2026** | **Atlas Commerce Android 2.0** | Contract tests, conflict/rejected split and held-write exit merged (#131); one polish pass left, then the 2.0 release _(live: `1.9.1`)_ | 🟡 in progress | ![96%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88-96%25-2ea44f?style=flat-square) |
-| **Q4 2026** | **Desktop — `0.1.0` pre-release** | Pre-release published in the coming days: every web feature, offline mode better than Android's because a desktop has no storage or battery limit _(live: `0.3.2`)_ | 🟡 in progress | ![15%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93-15%25-6e7681?style=flat-square) |
+| **Q4 2026** | **Desktop — `0.1.0` pre-release** | Pre-release published in the coming days: every web feature, offline mode better than Android's because a desktop has no storage or battery limit _(live: `0.1.0-alpha.1`)_ | 🟡 in progress | ![15%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93-15%25-6e7681?style=flat-square) |
 | **Q1 2027** | **Atlas Shop v1 — catalogue** | New repository; products, prices, stock availability and media read live from Atlas Commerce via Partner API v1 | ⚪ not started | ![0%](https://img.shields.io/badge/%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93-0%25-6e7681?style=flat-square) |
 | **Q1 2027** | **Support portal v1 (help platform)** | A separate help portal — not the in-app contact page: knowledge base, ticket submission and history, status page, and tickets linked to real customer and order records | ⚪ planned | ![10%](https://img.shields.io/badge/%E2%96%88%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93-10%25-6e7681?style=flat-square) |
 | **Q2 2027** | **Atlas Shop — orders & checkout** | Cart, orders, payment options, stock reservation written back to the ERP | ⚪ planned | ![0%](https://img.shields.io/badge/%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93-0%25-6e7681?style=flat-square) |
 | **Q2 2027** | **Shared connection layer** | Idempotent offline-operations contract live across web and Android; extend to Shop and Support | 🟡 in progress | ![82%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%93%E2%96%93-82%25-2ea44f?style=flat-square) |
-| **Q2 2027** | **Desktop 1.0** | Full module parity reached; signed auto-updates and a stable `1.0.0` after the pre-release series _(live: `0.3.2`)_ | ⚪ planned | ![15%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93-15%25-6e7681?style=flat-square) |
+| **Q2 2027** | **Desktop 1.0** | Full module parity reached; signed auto-updates and a stable `1.0.0` after the pre-release series _(live: `0.1.0-alpha.1`)_ | ⚪ planned | ![15%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93-15%25-6e7681?style=flat-square) |
 | **Q3 2027** | **Unified experience** | Single sign-on across products, one alert inbox, one customer view | ⚪ planned | ![15%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93-15%25-6e7681?style=flat-square) |
 | **Q3 2027** | **DGI e-invoicing readiness** | Adapter, state machine, archive and RBAC are live and tested; submissions still go through the stub until the official DGI platform publishes its API | 🟡 partial | ![62%](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%93%E2%96%93%E2%96%93%E2%96%93-62%25-fbca04?style=flat-square) |
 | **Q4 2027** | **Complete, enhanced system** | Documentation, polish, migrations, v1.x across every client — one platform | ⚪ planned | ![5%](https://img.shields.io/badge/%E2%96%88%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%93-5%25-6e7681?style=flat-square) |
